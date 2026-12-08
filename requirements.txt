@@ -1,0 +1,3 @@
+garmin-connect-personal-api-python
+google-cloud-bigquery
+python-dotenv
